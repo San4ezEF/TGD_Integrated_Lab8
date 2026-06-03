@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0e6be63bf7e2b247b04b1bad3e68391, type: 3}
+  m_Name: Quest_KillSpiders
+  m_EditorClassIdentifier: 
+  questId: quest_kill_spiders
+  questName: "\u041F\u0430\u0443\u043A\u0438 \u0432 \u0448\u0430\u0445\u0442\u0435"
+  description: "\u041F\u043E\u0441\u043B\u0435 \u0433\u043E\u0431\u043B\u0438\u043D\u043E\u0432
+    \u041C\u0430\u0440\u0430 \u043F\u0440\u043E\u0441\u0438\u0442 \u0437\u0430\u0447\u0438\u0441\u0442\u0438\u0442\u044C
+    \u0448\u0430\u0445\u0442\u0443 \u043E\u0442 4 \u043F\u0430\u0443\u043A\u043E\u0432.\r"
+  goals:
+  - type: 1
+    requiredAmount: 4
+    requiredItem: {fileID: 0}
+    enemyType: Spider
+    npcId: 
+  - type: 0
+    requiredAmount: 4
+    requiredItem: {fileID: 11400000, guid: 3a60490efdadeca4b934194b63380279, type: 2}
+    enemyType: 
+    npcId: 
+  completionMode: 1
+  consumeCollectItemsOnComplete: 1
+  rewardItems:
+  - {fileID: 11400000, guid: 1ba24660d743e834b9d8bf4bc14543f0, type: 2}
+  rewardAmounts: 01000000
+  rewardExperience: 160
+  rewardTalentPoints: 1

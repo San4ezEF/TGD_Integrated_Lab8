@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bab29eccbcef0ee42bba46f9fc5d7bed, type: 3}
+  m_Name: Ability_IceSpike
+  m_EditorClassIdentifier: 
+  abilityName: New Ability
+  icon: {fileID: 21300000, guid: 2978a94cc34edc244ae4c10826566395, type: 3}
+  cooldown: 4
+  manaCost: 25
+  damage: 40
+  range: 20
+  addPlayerDamageStat: 1
+  effectPrefab: {fileID: 22093865804694038, guid: 5f12c385f7522694c9274049137668c7,
+    type: 3}
+  castSound: {fileID: 0}

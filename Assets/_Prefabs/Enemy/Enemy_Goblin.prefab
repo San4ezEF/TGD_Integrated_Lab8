@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5118536488977847256
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -51.952023
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00000047683716
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -66.46357
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1902838328966055547, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_Name
+      value: Enemy_Goblin
+      objectReference: {fileID: 0}
+    - target: {fileID: 4213232506160068849, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1902838328966055547, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 494131755298791162}
+  m_SourcePrefab: {fileID: 100100000, guid: 044a6c749f52fff4fa7f6eee255d74f6, type: 3}
+--- !u!4 &6209157791803969305 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1235092185367796929, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+    type: 3}
+  m_PrefabInstance: {fileID: 5118536488977847256}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6728532538020812195 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1902838328966055547, guid: 044a6c749f52fff4fa7f6eee255d74f6,
+    type: 3}
+  m_PrefabInstance: {fileID: 5118536488977847256}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &494131755298791162
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6728532538020812195}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67c9bb2c54a30ec4e80761d625cfccef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyType: Goblin
+  interactionPrompt: Attack
+  allowDebugInteractKill: 0
+  maxHealth: 40
+  currentHealth: 0
+  experienceReward: 20
+  contactDamage: 10
+  contactDamageCooldown: 1
+  respawnAfterDeath: 1
+  respawnDelay: 10
+  dropItems:
+  - item: {fileID: 11400000, guid: 2b4c4bc3c4395354786f4be1d48801b6, type: 2}
+    amount: 2
+    chance: 0.78
+    pickupPrefab: {fileID: 0}
+  - item: {fileID: 11400000, guid: 03bf953de6b3b21499c9a704320503f7, type: 2}
+    amount: 1
+    chance: 0.761
+    pickupPrefab: {fileID: 0}
+  - item: {fileID: 11400000, guid: 1bfd89a199afde9428ed24d703ef556f, type: 2}
+    amount: 1
+    chance: 1
+    pickupPrefab: {fileID: 0}
+  addLootDirectlyToPlayerInventory: 1
+  lootSpawnPoint: {fileID: 6209157791803969305}

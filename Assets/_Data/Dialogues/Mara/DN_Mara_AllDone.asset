@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e96e9de2c23f644c8aae768f15d6a16, type: 3}
+  m_Name: DN_Mara_AllDone
+  m_EditorClassIdentifier: 
+  npcLine: "\u0411\u043E\u043B\u044C\u0448\u0435 \u0446\u0435\u043B\u0435\u0439 \u043D\u0435\u0442.
+    \u0414\u043E\u0440\u043E\u0433\u0430 \u0438 \u0448\u0430\u0445\u0442\u0430 \u043F\u043E\u0434
+    \u043A\u043E\u043D\u0442\u0440\u043E\u043B\u0435\u043C.\r\n"
+  responses:
+  - responseText: "\u0425\u043E\u0440\u043E\u0448\u043E"
+    nextNode: {fileID: 0}
+    itemCondition: 0
+    requiredItem: {fileID: 0}
+    requiredItemAmount: 0
+    questToStart: {fileID: 0}
+    questToComplete: {fileID: 0}
+    consumeRequiredItemOnSelect: 0
+    closeDialogueOnSelect: 1

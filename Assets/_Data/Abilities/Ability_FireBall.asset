@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bab29eccbcef0ee42bba46f9fc5d7bed, type: 3}
+  m_Name: Ability_FireBall
+  m_EditorClassIdentifier: 
+  abilityName: Fire Ball
+  icon: {fileID: 21300000, guid: 3eb451cd60d4e5441b0f0174133fd5fe, type: 3}
+  cooldown: 4
+  manaCost: 25
+  damage: 40
+  range: 20
+  addPlayerDamageStat: 1
+  effectPrefab: {fileID: 7724990780504397559, guid: b5f46d1830846a7479b0a67a521c2393,
+    type: 3}
+  castSound: {fileID: 0}

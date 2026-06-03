@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e96e9de2c23f644c8aae768f15d6a16, type: 3}
+  m_Name: DN_Mara_Goblins_Lore
+  m_EditorClassIdentifier: 
+  npcLine: "\u041E\u043D\u0438 \u043F\u0440\u0438\u0448\u043B\u0438 \u0438\u0437
+    \u043E\u0432\u0440\u0430\u0433\u0430 \u043F\u043E\u0441\u043B\u0435 \u043E\u0431\u0432\u0430\u043B\u0430.
+    \u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u0432\u043E\u0440\u043E\u0432\u0430\u043B\u0438
+    \u0435\u0434\u0443, \u0442\u0435\u043F\u0435\u0440\u044C \u043D\u0430\u043F\u0430\u0434\u0430\u044E\u0442
+    \u043E\u0442\u043A\u0440\u044B\u0442\u043E.\r\n"
+  responses:
+  - responseText: "\u042F \u0440\u0430\u0437\u0431\u0435\u0440\u0443\u0441\u044C.
+      \u0427\u0442\u043E  \u043D\u0443\u0436\u043D\u043E"
+    nextNode: {fileID: 11400000, guid: 28932a355d8756343b4d2c8b05fba156, type: 2}
+    itemCondition: 0
+    requiredItem: {fileID: 0}
+    requiredItemAmount: 0
+    questToStart: {fileID: 0}
+    questToComplete: {fileID: 0}
+    consumeRequiredItemOnSelect: 0
+    closeDialogueOnSelect: 0
+  - responseText: "\u041D\u0435 \u0441\u0435\u0439\u0447\u0430\u0441."
+    nextNode: {fileID: 0}
+    itemCondition: 0
+    requiredItem: {fileID: 0}
+    requiredItemAmount: 0
+    questToStart: {fileID: 0}
+    questToComplete: {fileID: 0}
+    consumeRequiredItemOnSelect: 0
+    closeDialogueOnSelect: 1
